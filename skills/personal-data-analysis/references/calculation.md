@@ -11,3 +11,6 @@
 - pool 例 `{"mode":"pool","pool":120,"weights":{"甲":3,"其余":7}}`。按权重返回分摊金额。调整前后各运行一次，再对比；单一时间点无图。
 
 可选 display 对象设置 title、unit、labels 两端标签、scale 正数除数、decimals 小数位、note 来源或假设、font 本机字体文件路径。图上采用真实零线。相对总额很小的变动可另作以零为起点的净变化图。图上保留正负两侧的重要因素，长清单分层汇总后在明细保留逐项数字。
+
+
+生成报告图时在 display 中填写 source（来源和期间）与 note（口径或范围）。style 默认 report，使用米色底。放映时选 slides，使用白底，font 指向本地楷体文件。PNG 适合预览，默认楷体 PDF 中请用同源结果重绘矢量文字以便验收。详见[报告视觉](report-style.md)。

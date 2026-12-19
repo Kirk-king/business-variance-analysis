@@ -12,6 +12,14 @@
 | 单均成本为什么下降 | 按项目绘制瀑布图，分离自身与结构变化，核对总量 |
 | 现有资源能支持多少需求 | 逐时点峰值、硬约束、未满足量和方案临界点 |
 
+## 报告与汇报
+
+> 请用 $personal-data-analysis 解释单均成本变化，整理为一页分析报告，附瀑布图和可核对的明细。
+
+按[报告视觉与验收](skills/personal-data-analysis/references/report-style.md)区分阅读报告和会议汇报。默认使用棕色标题、米色证据区、图表来源和口径注记。直接问数时按需回答。用户指定的字体与模板优先。
+
+按默认规范制作后，运行 `python skills/personal-data-analysis/scripts/check_report.py 路径`。PDF 需安装 PyMuPDF，检查各页可见文字的楷体嵌入与缺字。PPTX 检查画布、可识别的标题条和显式表头色。继承样式、图中文字和页面布局还需看渲染结果。
+
 ## 安装与使用
 
 > 请用 $skill-installer 从 Kirk-king/business-variance-analysis 安装 skills/personal-data-analysis。
