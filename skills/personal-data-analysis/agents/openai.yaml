@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人数据分析"
+  short_description: "从你的问题出发，分析现状、趋势、差异、异常与瓶颈，比较方案并核实关键假设"
+  default_prompt: "请用 $personal-data-analysis 按我的习惯分析这份数据，先回答关键问题，再给依据和影响判断的条件。"

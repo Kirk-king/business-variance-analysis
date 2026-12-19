@@ -1,0 +1,7 @@
+{
+  "mode": "risk",
+  "groups": {
+    "现场支持": {"total": 20, "events": 6, "pending": 5},
+    "远程支持": {"total": 100, "events": 9}
+  }
+}

@@ -3,7 +3,7 @@ from fractions import Fraction as F
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "skills/business-variance-analysis/scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "skills/personal-data-analysis/scripts"))
 from variance import allocate, bridge, components, mix, unique, volume_price
 
 
