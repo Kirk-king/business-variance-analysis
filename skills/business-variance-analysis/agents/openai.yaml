@@ -1,0 +1,4 @@
+interface:
+  display_name: "经营差异分析"
+  short_description: "用瀑布图拆解成本与毛利变化，分清单价、效率、业务量和结构影响"
+  default_prompt: "请用 $business-variance-analysis 分析两期单均成本和毛利，量化每项贡献并画瀑布图。"
