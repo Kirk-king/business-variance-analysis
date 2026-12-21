@@ -1,0 +1,13 @@
+{
+  "source": "模拟数据",
+  "period": "示例年度",
+  "unit": "万元",
+  "revenue": 1000,
+  "net_profit": 120,
+  "avg_assets": 800,
+  "avg_equity": 400,
+  "revenues": {"操作收入": 700, "仓储收入": 300},
+  "costs": {"人工成本": 400, "场地成本": 200, "其他成本": 100},
+  "expenses": 140,
+  "tax": 40
+}
